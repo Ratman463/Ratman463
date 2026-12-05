@@ -11,6 +11,7 @@
 ---
 
 ## 🧑‍💻 Website
+- 博客: https://blog.ratapi.com/
 - dsh / claude plugins: https://ratapi.com/
 - applechan game: https://game.ratapi.com/
 - 奶龙站: https://xn--yus254n.world/
